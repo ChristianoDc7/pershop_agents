@@ -1,0 +1,4 @@
+geopy==2.4.1
+groq==0.37.1
+python-dotenv==1.2.1
+
